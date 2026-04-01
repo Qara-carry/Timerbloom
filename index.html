@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>简单计时器</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>简单计时器</h1>
+
+    <!-- 切换按钮 -->
+    <div class="mode-switch">
+        <button class="mode active" data-mode="timer">计时</button>
+        <button class="mode" data-mode="countdown">倒计</button>
+    </div>
+
+    <!-- 计时模块 -->
+    <div id="timer-mode">
+        <div class="clock-display" id="timer-display">00:00:00</div>
+        <div class="controls-vertical">
+            <button id="timer-start" class="start-btn">▶ 开始</button>
+            <button id="timer-reset" class="reset-btn">⟳ 重置</button>
+        </div>
+    </div>
+
+    <!-- 倒计时模块 -->
+    <div id="countdown-mode" style="display:none;">
+        <div class="clock-display" id="countdown-display">00:00:00</div>
+
+        <div class="preset-buttons">
+            <button class="preset" data-time="1500">🍅<br>番茄钟 25:00</button>
+            <button class="preset" data-time="300">☕<br>短休息 05:00</button>
+            <button class="preset" data-time="900">📖<br>阅读 15:00</button>
+            <button class="preset" data-time="1800">💪<br>锻炼 30:00</button>
+            <button class="preset" data-time="600">😐<br>无聊 10:00</button>
+        </div>
+
+        <div class="custom-time">
+            自定义时间：
+            <input type="number" id="custom-hours" placeholder="0" min="0"> :
+            <input type="number" id="custom-minutes" placeholder="0" min="0" max="59"> :
+            <input type="number" id="custom-seconds" placeholder="0" min="0" max="59">
+            <button id="custom-set">设置</button>
+        </div>
+
+        <div class="controls-vertical">
+            <button id="countdown-start" class="start-btn">▶ 开始</button>
+            <button id="countdown-reset" class="reset-btn">⟳ 重置</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
